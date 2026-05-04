@@ -1,0 +1,4065 @@
+
+
+--[[
+Function Dump: Unknown Name
+
+Function Upvalues: Unknown Name
+		1 [table]:
+		1 [table] table: 0x40327120226814df
+				1 [function] = Unknown Name
+				2 [function] = Unknown Name
+				3 [function] = Unknown Name
+				4 [function] = Unknown Name
+
+Function Constants: Unknown Name
+
+====================================================================================================
+
+Function Dump: Unknown Name
+
+Function Upvalues: Unknown Name
+		1 [Instance] = Utils
+		2 [Instance] = Debris
+		3 [Instance] = TweenService
+		4 [table]:
+		4 [table] table: 0x1d3f85cd64b1509f
+				1 [function] = DomainBurst
+				2 [function] = ColorSeqLerpc
+				3 [function] = ResizeParticle
+				4 [function] = KnitInit
+				5 [function] = PlayParticles
+				6 [function] = Notification
+				7 [function] = WorldModelChar
+				8 [function] = DomainMapFade
+				9 [table]:
+				Voxels [table] table: 0xfd317a9445b05b0f
+						1 [table]:
+						59344 [table] table: 0x1079aaffdc1deb5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						2 [table]:
+						59030 [table] table: 0x8ef93db5855ad09f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						3 [table]:
+						58817 [table] table: 0xf816354fd8579bbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						4 [table]:
+						58616 [table] table: 0xafd9ebe6e06b46ff
+								1 [Instance] = DebreeRef
+						5 [table]:
+						58757 [table] table: 0xe026bde6523516df
+								1 [Instance] = DebreeRef
+						6 [table]:
+						58506 [table] table: 0x5f0c4f531252a5ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						7 [table]:
+						59369 [table] table: 0x8997e60aa319fe5f
+								1 [Instance] = DebreeRef
+						8 [table]:
+						58604 [table] table: 0x7a57e9eb7bda420f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						9 [table]:
+						58239 [table] table: 0x3fcaf69a69776fdf
+								1 [Instance] = DebreeRef
+						10 [table]:
+						58208 [table] table: 0x968fc5c8d0cf84ef
+								1 [Instance] = DebreeRef
+						11 [table]:
+						58212 [table] table: 0x9ed09afaf7306eaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						12 [table]:
+						58466 [table] table: 0x873315c6efbb4adf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						13 [table]:
+						58094 [table] table: 0x98f9821444c7e77f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						14 [table]:
+						57495 [table] table: 0xb4ed5f4f248c887f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						15 [table]:
+						58901 [table] table: 0x8f80a572520b568f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						16 [table]:
+						59070 [table] table: 0xaf09cef3830e7dff
+								1 [Instance] = DebreeRef
+						17 [table]:
+						59261 [table] table: 0x5911b5bd15c732bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						18 [table]:
+						59236 [table] table: 0x37263b02686e71cf
+								1 [Instance] = DebreeRef
+						19 [table]:
+						58207 [table] table: 0x02867f23a06c6f7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						20 [table]:
+						56395 [table] table: 0xb8efbbd71954eccf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						21 [table]:
+						59143 [table] table: 0x94a3ad3081a3b9bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						22 [table]:
+						59034 [table] table: 0x13fb4839d1abed7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						23 [table]:
+						58462 [table] table: 0xfe503b6ef6fb0fcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						24 [table]:
+						59373 [table] table: 0x0bb3e3f447f2d17f
+								1 [Instance] = DebreeRef
+						25 [table]:
+						58049 [table] table: 0x7be86952d62c37ef
+								1 [Instance] = DebreeRef
+						26 [table]:
+						59363 [table] table: 0x0af6f46209438f2f
+								1 [Instance] = DebreeRef
+						27 [table]:
+						59230 [table] table: 0x03d4fd0e81dd716f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						28 [table]:
+						59271 [table] table: 0x95cd15b5d3bc780f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						29 [table]:
+						59184 [table] table: 0x279c869f18b5292f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						30 [table]:
+						59244 [table] table: 0x6babd17fc985e54f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						31 [table]:
+						58769 [table] table: 0x1cd617fa157aa59f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						32 [table]:
+						59037 [table] table: 0xd7a905fc37f5ba1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						33 [table]:
+						58939 [table] table: 0xc23885bb2437f8bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						34 [table]:
+						57661 [table] table: 0xc4507341068a255f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						35 [table]:
+						58631 [table] table: 0xd90e32f73e3bdf1f
+								1 [Instance] = DebreeRef
+						36 [table]:
+						58827 [table] table: 0x83f7e07e830b235f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						37 [table]:
+						58831 [table] table: 0x6eb4f3df4ecb8a0f
+								1 [Instance] = DebreeRef
+						38 [table]:
+						58463 [table] table: 0xa99f0272e588514f
+								1 [Instance] = DebreeRef
+						39 [table]:
+						58566 [table] table: 0xe70ca5fe1e2132bf
+								1 [Instance] = DebreeRef
+						40 [table]:
+						57363 [table] table: 0x9252fa5503d4ca6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						41 [table]:
+						59083 [table] table: 0xc1e5ade1c4bccbaf
+								1 [Instance] = DebreeRef
+						42 [table]:
+						58922 [table] table: 0x60e9b6ec3c65afdf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						43 [table]:
+						59255 [table] table: 0x0ed8f70aea4ba88f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						44 [table]:
+						55937 [table] table: 0xb5607e8e40c25a9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						45 [table]:
+						58719 [table] table: 0xc404b13181969f1f
+								1 [Instance] = DebreeRef
+						46 [table]:
+						59027 [table] table: 0x0b38a6071f0b6fdf
+								1 [Instance] = DebreeRef
+						47 [table]:
+						57747 [table] table: 0xa7aff3da857cfbef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						48 [table]:
+						58841 [table] table: 0x7f0280f7b0736b9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						49 [table]:
+						58494 [table] table: 0x24c91cd3e7311f6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						50 [table]:
+						59298 [table] table: 0xb50c50f637f203af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						51 [table]:
+						58210 [table] table: 0xc2d445f04d49baff
+								1 [Instance] = DebreeRef
+						52 [table]:
+						59223 [table] table: 0xfcdc77fc3268064f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						53 [table]:
+						55769 [table] table: 0x8271de7a656ea9bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						54 [table]:
+						59291 [table] table: 0xfb54e057fe55ad4f
+								1 [Instance] = DebreeRef
+						55 [table]:
+						58658 [table] table: 0x2679cff6fbb5127f
+								1 [Instance] = DebreeRef
+						56 [table]:
+						59260 [table] table: 0x382cdbdabca95c6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						57 [table]:
+						58634 [table] table: 0xa5fde0181cbf2d5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						58 [table]:
+						58682 [table] table: 0x2c6692d8ff5348ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						59 [table]:
+						58852 [table] table: 0x64674addfff2884f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						60 [table]:
+						55983 [table] table: 0x774640c1535fb74f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						61 [table]:
+						58095 [table] table: 0xb92ed6629f26a30f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						62 [table]:
+						59313 [table] table: 0xc7236a087fcb659f
+								1 [Instance] = DebreeRef
+						63 [table]:
+						58884 [table] table: 0xa3f7d5fc58d13a3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						64 [table]:
+						55981 [table] table: 0x2cbc9f310a10ed3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						65 [table]:
+						59243 [table] table: 0xaaa4271600d6af3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						66 [table]:
+						58024 [table] table: 0xb61de129558cffff
+								1 [Instance] = DebreeRef
+						67 [table]:
+						59337 [table] table: 0x162defb6650e958f
+								1 [Instance] = DebreeRef
+						68 [table]:
+						59226 [table] table: 0x4f4712d0631589af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						69 [table]:
+						58097 [table] table: 0xa040f42d5e90797f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						70 [table]:
+						59459 [table] table: 0x268307dafe16632f
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						71 [table]:
+						59432 [table] table: 0x3d1f64a6b3662ebf
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						72 [table]:
+						58282 [table] table: 0xe85b8d1d9d3f79bf
+								1 [Instance] = DebreeRef
+						73 [table]:
+						58676 [table] table: 0x5d20662cb1d0c44f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						74 [table]:
+						58628 [table] table: 0x6f5d9ead4326a86f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						75 [table]:
+						58709 [table] table: 0x9653bb216b59b9bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						76 [table]:
+						58449 [table] table: 0x523e88e7dcace31f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						77 [table]:
+						55910 [table] table: 0xa8dad9aef4fe559f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						78 [table]:
+						58516 [table] table: 0x67216243eb5dde6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						79 [table]:
+						58733 [table] table: 0x0f8a1bec0b2473df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						80 [table]:
+						59049 [table] table: 0x5327794473530a8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						81 [table]:
+						58716 [table] table: 0xa58108753013273f
+								1 [Instance] = DebreeRef
+						82 [table]:
+						59122 [table] table: 0x48cc36c456fd702f
+								1 [Instance] = DebreeRef
+						83 [table]:
+						59311 [table] table: 0x646dbbc2c6c719ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						84 [table]:
+						58902 [table] table: 0xa0c56ac376c9339f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						85 [table]:
+						58455 [table] table: 0x064002ff5f44acaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						86 [table]:
+						59338 [table] table: 0x6ad17fbe9790a9df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						87 [table]:
+						58238 [table] table: 0xa1d5afdabca100ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						88 [table]:
+						58461 [table] table: 0xfb421b1852929c8f
+								1 [Instance] = DebreeRef
+						89 [table]:
+						59274 [table] table: 0x7647a4d9e13fc4ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						90 [table]:
+						58457 [table] table: 0x58cb69ae51e0f08f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						91 [table]:
+						58389 [table] table: 0x84a3cf824875517f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						92 [table]:
+						58720 [table] table: 0xc4a66069b4c7302f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						93 [table]:
+						58535 [table] table: 0x183c2ec8f9cfbaef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						94 [table]:
+						59159 [table] table: 0x7401a42d9066a0af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						95 [table]:
+						58713 [table] table: 0x4c1afee99f5d8f2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						96 [table]:
+						58651 [table] table: 0xb4f1e50d047ecd8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						97 [table]:
+						59109 [table] table: 0xb9c5846c9a28cbaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						98 [table]:
+						56390 [table] table: 0xb13c5be4201d7eaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						99 [table]:
+						59399 [table] table: 0x0cfc4d8718d7691f
+								1 [Instance] = DebreeRef
+						100 [table]:
+						58603 [table] table: 0x5b732b9b955b807f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						101 [table]:
+						58698 [table] table: 0x103e094aef5cd6cf
+								1 [Instance] = DebreeRef
+						102 [table]:
+						57755 [table] table: 0xded63b687a935c6f
+								1 [Instance] = DebreeRef
+						103 [table]:
+						59218 [table] table: 0xd0b6bdac14f79aaf
+								1 [Instance] = DebreeRef
+						104 [table]:
+						59460 [table] table: 0x11445148e2c4657f
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						105 [table]:
+						58381 [table] table: 0xb0de1a5d1e4888ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						106 [table]:
+						55951 [table] table: 0xc48345c770c7002f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						107 [table]:
+						58809 [table] table: 0x9d71f0c24b0ed88f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						108 [table]:
+						57772 [table] table: 0x641afc1fc49e2fff
+								1 [Instance] = DebreeRef
+						109 [table]:
+						58633 [table] table: 0xb87c836f2678bbef
+								1 [Instance] = DebreeRef
+						110 [table]:
+						58480 [table] table: 0x76375a7dea78ffaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						111 [table]:
+						57970 [table] table: 0xadf9658bb63f6daf
+								1 [Instance] = DebreeRef
+						112 [table]:
+						59161 [table] table: 0x0ee06389e86affff
+								1 [Instance] = DebreeRef
+						113 [table]:
+						58883 [table] table: 0xf0b2036601a318ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						114 [table]:
+						55948 [table] table: 0x5834d04ce207a1df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						115 [table]:
+						59470 [table] table: 0x1202a9a5bdb1b40f
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						116 [table]:
+						59383 [table] table: 0x02bf0b897aae11df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						117 [table]:
+						58423 [table] table: 0x0e617bfaab69ce0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						118 [table]:
+						57972 [table] table: 0x55b7887a4760899f
+								1 [Instance] = DebreeRef
+						119 [table]:
+						59181 [table] table: 0x2ddda82412f8b3bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						120 [table]:
+						57673 [table] table: 0xef27eae971ecb6bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						121 [table]:
+						58748 [table] table: 0x93a55fee617c444f
+								1 [Instance] = DebreeRef
+						122 [table]:
+						58881 [table] table: 0xd597a3610aa7f49f
+								1 [Instance] = DebreeRef
+						123 [table]:
+						58908 [table] table: 0x4a80701c1de20c7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						124 [table]:
+						59091 [table] table: 0xb29fd9b6b434499f
+								1 [Instance] = DebreeRef
+						125 [table]:
+						58227 [table] table: 0xb87bdc2254ab4d8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						126 [table]:
+						58798 [table] table: 0x8a115747c3d56f0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						127 [table]:
+						57614 [table] table: 0xc24a955ecb1c2bdf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						128 [table]:
+						57669 [table] table: 0x6afbb86d94e25bff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						129 [table]:
+						59429 [table] table: 0x680a4560ca5be74f
+								1 [Instance] = DebreeRef
+						130 [table]:
+						59217 [table] table: 0x4c1d9a7990b91bff
+								1 [Instance] = DebreeRef
+						131 [table]:
+						58201 [table] table: 0x38dd76cb3d17f2bf
+								1 [Instance] = DebreeRef
+						132 [table]:
+						58897 [table] table: 0xb095d59e6bfc15ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						133 [table]:
+						58702 [table] table: 0x62f59576ae2aad4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						134 [table]:
+						58079 [table] table: 0x837e7082ea068c0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						135 [table]:
+						58223 [table] table: 0x76d1efdbc54d376f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						136 [table]:
+						58015 [table] table: 0xcc6660c36bc956cf
+								1 [Instance] = DebreeRef
+						137 [table]:
+						58773 [table] table: 0x2822be7ab655449f
+								1 [Instance] = DebreeRef
+						138 [table]:
+						58725 [table] table: 0x41275c0909368a1f
+								1 [Instance] = DebreeRef
+						139 [table]:
+						58513 [table] table: 0xd2dbdf185f5a71ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						140 [table]:
+						59077 [table] table: 0x6918635e30acd05f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						141 [table]:
+						58717 [table] table: 0xa84870ce199bc49f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						142 [table]:
+						58732 [table] table: 0x34f8b176c27616cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						143 [table]:
+						59324 [table] table: 0x414b81b3714efa8f
+								1 [Instance] = DebreeRef
+						144 [table]:
+						59064 [table] table: 0x7266f0ad9d7e729f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						145 [table]:
+						58865 [table] table: 0xc37c6ad8dffa67df
+								1 [Instance] = DebreeRef
+						146 [table]:
+						59464 [table] table: 0xa5dec29b1e738a9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						147 [table]:
+						58206 [table] table: 0xfc08520b12f011df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						148 [table]:
+						59063 [table] table: 0x63e5b6620470e2cf
+								1 [Instance] = DebreeRef
+						149 [table]:
+						58860 [table] table: 0x645aefff30a8842f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						150 [table]:
+						59039 [table] table: 0xa39c9984b5af73af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						151 [table]:
+						58652 [table] table: 0xdfcecf89fc3d8a9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						152 [table]:
+						58937 [table] table: 0x46f4dace81040fcf
+								1 [Instance] = DebreeRef
+						153 [table]:
+						59052 [table] table: 0x30fea62700d18a6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						154 [table]:
+						58738 [table] table: 0x4895296d662adf1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						155 [table]:
+						58562 [table] table: 0x2201b3910328167f
+								1 [Instance] = DebreeRef
+						156 [table]:
+						56391 [table] table: 0xe189a59def5b15ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						157 [table]:
+						59382 [table] table: 0xf3c2510a53edfccf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						158 [table]:
+						58498 [table] table: 0x8b8581cd42cd18cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						159 [table]:
+						58489 [table] table: 0xf3971fc72e002d7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						160 [table]:
+						58518 [table] table: 0x80e41510fb0b03af
+								1 [Instance] = DebreeRef
+						161 [table]:
+						55960 [table] table: 0x2a90c71815597f7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						162 [table]:
+						58640 [table] table: 0x96544a94646d9c8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						163 [table]:
+						58797 [table] table: 0x6a086ecda9f84abf
+								1 [Instance] = DebreeRef
+						164 [table]:
+						59045 [table] table: 0x7d9502d7dac2a9ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						165 [table]:
+						58707 [table] table: 0x92a682517f52aebf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						166 [table]:
+						58477 [table] table: 0x01db72c9d139da5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						167 [table]:
+						58230 [table] table: 0xef7cef0b05b4a74f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						168 [table]:
+						58687 [table] table: 0x4376c95257c22bcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						169 [table]:
+						59029 [table] table: 0x2dbd3dc86074821f
+								1 [Instance] = DebreeRef
+						170 [table]:
+						58401 [table] table: 0x6a183ca27ee85f1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						171 [table]:
+						58519 [table] table: 0x86fb4f63d8dfc9cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						172 [table]:
+						58662 [table] table: 0x51b9b658b78be0af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						173 [table]:
+						59396 [table] table: 0x5eb00935121491af
+								1 [Instance] = DebreeRef
+						174 [table]:
+						58465 [table] table: 0xaa0149a9ba20659f
+								1 [Instance] = DebreeRef
+						175 [table]:
+						59071 [table] table: 0xcbb2544a989f785f
+								1 [Instance] = DebreeRef
+						176 [table]:
+						58069 [table] table: 0x33fa48a3e87eb29f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						177 [table]:
+						58521 [table] table: 0xa42c30044e1d422f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						178 [table]:
+						59435 [table] table: 0x0b5eba7ee734b02f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						179 [table]:
+						59339 [table] table: 0x8b8c56283161e92f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						180 [table]:
+						58656 [table] table: 0x78dd6132613491df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						181 [table]:
+						58905 [table] table: 0x68d9136978568c8f
+								1 [Instance] = DebreeRef
+						182 [table]:
+						55964 [table] table: 0x3adb621434c351df
+								1 [Instance] = DebreeRef
+						183 [table]:
+						59477 [table] table: 0x370ce815d128abcf
+								1 [Instance] = DebreeRef
+						184 [table]:
+						59209 [table] table: 0x5aae7e9483eed82f
+								1 [Instance] = DebreeRef
+						185 [table]:
+						58467 [table] table: 0x8feeee3ca47d842f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						186 [table]:
+						59380 [table] table: 0x2dee64e30a9f340f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						187 [table]:
+						58879 [table] table: 0x9b39185c87c1b0ff
+								1 [Instance] = DebreeRef
+						188 [table]:
+						57996 [table] table: 0xa6ea83b207c4049f
+								1 [Instance] = DebreeRef
+						189 [table]:
+						57764 [table] table: 0x7d4856d9cb6ba86f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						190 [table]:
+						59081 [table] table: 0xfcd7b77a91bbd4cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						191 [table]:
+						55770 [table] table: 0x9152f6042c8d66cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						192 [table]:
+						58430 [table] table: 0x94831cbdf1963e2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						193 [table]:
+						58779 [table] table: 0xc8400b85c5b2842f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						194 [table]:
+						59453 [table] table: 0x4e5fb87496982fdf
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						195 [table]:
+						58096 [table] table: 0x6a9bfff33675611f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						196 [table]:
+						58215 [table] table: 0x85fdc25cee6265ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						197 [table]:
+						58863 [table] table: 0x405a55514492084f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						198 [table]:
+						58186 [table] table: 0x319fc5515c4b526f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						199 [table]:
+						57763 [table] table: 0x448b3d69018c2ebf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						200 [table]:
+						59096 [table] table: 0xbb04309bcbeaaecf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						201 [table]:
+						57997 [table] table: 0xf863b61cac6eb15f
+								1 [Instance] = DebreeRef
+						202 [table]:
+						59355 [table] table: 0x463c53de920565bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						203 [table]:
+						56662 [table] table: 0x833fc6a9da258f9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						204 [table]:
+						58187 [table] table: 0xbeb393c0d215a73f
+								1 [Instance] = DebreeRef
+						205 [table]:
+						59348 [table] table: 0x5c5b5e59dcff1c3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						206 [table]:
+						58500 [table] table: 0xb81f2938316fa52f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						207 [table]:
+						58390 [table] table: 0x6d6e8110110b750f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						208 [table]:
+						59333 [table] table: 0xdfaebeaab261889f
+								1 [Instance] = DebreeRef
+						209 [table]:
+						58458 [table] table: 0x48087c340b37d19f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						210 [table]:
+						59305 [table] table: 0x085943aa60b251df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						211 [table]:
+						59148 [table] table: 0xaa34c18ed66f8f2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						212 [table]:
+						58439 [table] table: 0x0aefecd5149274ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						213 [table]:
+						55908 [table] table: 0xc770d15ec77ef3ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						214 [table]:
+						58910 [table] table: 0xb8fa39c16c47881f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						215 [table]:
+						58555 [table] table: 0x17b5f0c37ebd5b1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						216 [table]:
+						58531 [table] table: 0x9fe0f61480a50f2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						217 [table]:
+						58743 [table] table: 0x827886405bbd7e5f
+								1 [Instance] = DebreeRef
+						218 [table]:
+						59078 [table] table: 0x378e344de708acff
+								1 [Instance] = DebreeRef
+						219 [table]:
+						58814 [table] table: 0x6ed60a0422544d8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						220 [table]:
+						58671 [table] table: 0x8d20a3c36a5fe14f
+								1 [Instance] = DebreeRef
+						221 [table]:
+						59301 [table] table: 0xcbbadbb1847a8d8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						222 [table]:
+						55932 [table] table: 0xe13708a7ec2d944f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						223 [table]:
+						58864 [table] table: 0x577703217d1cda5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						224 [table]:
+						58629 [table] table: 0x4628c66988f72ebf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						225 [table]:
+						57766 [table] table: 0x0acd722dd9891c8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						226 [table]:
+						59425 [table] table: 0xeb07afae299f2b0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						227 [table]:
+						59310 [table] table: 0x4ba690510236f91f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						228 [table]:
+						58435 [table] table: 0xc9536ab67fdd043f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						229 [table]:
+						57792 [table] table: 0xa3e19da248dc00ff
+								1 [Instance] = DebreeRef
+						230 [table]:
+						57501 [table] table: 0x68a6cfb64914c64f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						231 [table]:
+						58545 [table] table: 0xa61a43cb8ff85d6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						232 [table]:
+						58422 [table] table: 0x372a158efcba3a6f
+								1 [Instance] = DebreeRef
+						233 [table]:
+						58398 [table] table: 0xa35ce005d64798df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						234 [table]:
+						55933 [table] table: 0xd2ddd4cf2588ce5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						235 [table]:
+						55974 [table] table: 0x79882c14133c786f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						236 [table]:
+						58538 [table] table: 0xca999a24c662724f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						237 [table]:
+						58870 [table] table: 0x3ea9e31058369fef
+								1 [Instance] = DebreeRef
+						238 [table]:
+						59292 [table] table: 0xc14abeee892b4a1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						239 [table]:
+						59174 [table] table: 0x98dcd287f973065f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						240 [table]:
+						58441 [table] table: 0xd465d5388615909f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						241 [table]:
+						58491 [table] table: 0x9c8f607a7545a3ff
+								1 [Instance] = DebreeRef
+						242 [table]:
+						58382 [table] table: 0xa8d2af7533ec47af
+								1 [Instance] = DebreeRef
+						243 [table]:
+						59279 [table] table: 0xc8bb37752fd7ffff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						244 [table]:
+						55909 [table] table: 0xa80d83309dbf8c8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						245 [table]:
+						58661 [table] table: 0x22a2f09cc3b4a73f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						246 [table]:
+						59074 [table] table: 0x8b40469546ef7aef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						247 [table]:
+						58438 [table] table: 0x1b94c87cb46055af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						248 [table]:
+						58222 [table] table: 0xe5e4039de0bc55df
+								1 [Instance] = DebreeRef
+						249 [table]:
+						58425 [table] table: 0xd5fd66df253ffa8f
+								1 [Instance] = DebreeRef
+						250 [table]:
+						58487 [table] table: 0xd98d8cf89a354abf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						251 [table]:
+						55939 [table] table: 0x25aebe6d51fb3d5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						252 [table]:
+						58181 [table] table: 0xe5e7459a104eeb5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						253 [table]:
+						58690 [table] table: 0x95dfed53511ea15f
+								1 [Instance] = DebreeRef
+						254 [table]:
+						59192 [table] table: 0x14f14f9e8cb3582f
+								1 [Instance] = DebreeRef
+						255 [table]:
+						58765 [table] table: 0xcf4f8433a7fa63ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						256 [table]:
+						59416 [table] table: 0xcfea959e422e88ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						257 [table]:
+						58551 [table] table: 0x11cbcbe3293ee57f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						258 [table]:
+						59157 [table] table: 0x37847b100e866d4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						259 [table]:
+						57735 [table] table: 0xf291647ca577c21f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						260 [table]:
+						57618 [table] table: 0x87c6a2f86855271f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						261 [table]:
+						59434 [table] table: 0xeb880596ed8656df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						262 [table]:
+						57483 [table] table: 0xe7d714b63470634f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						263 [table]:
+						58508 [table] table: 0x0d92dcd284d6fb4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						264 [table]:
+						57503 [table] table: 0xd918bc777bd0c9af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						265 [table]:
+						58098 [table] table: 0xbb39e9f79fdfe4af
+								1 [Instance] = DebreeRef
+						266 [table]:
+						58539 [table] table: 0xca34cbf20db3905f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						267 [table]:
+						58567 [table] table: 0xa27861b2e17d4f2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						268 [table]:
+						57966 [table] table: 0xa34140f3f47cf89f
+								1 [Instance] = DebreeRef
+						269 [table]:
+						58886 [table] table: 0xb318a847b006944f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						270 [table]:
+						58403 [table] table: 0xdbee645d2d0ce73f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						271 [table]:
+						57674 [table] table: 0xc6a32645074993cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						272 [table]:
+						59323 [table] table: 0x22b0e19e064a527f
+								1 [Instance] = DebreeRef
+						273 [table]:
+						59252 [table] table: 0x7abb5f1e5a8b9f1f
+								1 [Instance] = DebreeRef
+						274 [table]:
+						58383 [table] table: 0x01d35b307d7ec0ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						275 [table]:
+						58552 [table] table: 0x3e9e0573667f390f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						276 [table]:
+						59082 [table] table: 0xd7b34eecb878e9df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						277 [table]:
+						57775 [table] table: 0x5f8ebafa79bcb24f
+								1 [Instance] = DebreeRef
+						278 [table]:
+						59235 [table] table: 0x1c9d5195508850bf
+								1 [Instance] = DebreeRef
+						279 [table]:
+						59231 [table] table: 0x108f8898cadc51bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						280 [table]:
+						58224 [table] table: 0x0c6420c536c6936f
+								1 [Instance] = DebreeRef
+						281 [table]:
+						58479 [table] table: 0x0e51d18e2199302f
+								1 [Instance] = DebreeRef
+						282 [table]:
+						58528 [table] table: 0x2935056993e0ad5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						283 [table]:
+						59430 [table] table: 0xb75d81d18f3b1c8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						284 [table]:
+						59358 [table] table: 0xcedf525aece8673f
+								1 [Instance] = DebreeRef
+						285 [table]:
+						59366 [table] table: 0x376e41abe49a16df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						286 [table]:
+						59152 [table] table: 0x58f2dab92bc9f50f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						287 [table]:
+						58785 [table] table: 0x74bdcd567a348cef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						288 [table]:
+						58821 [table] table: 0x1d016f007d136f7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						289 [table]:
+						59090 [table] table: 0xedb47458222cf48f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						290 [table]:
+						58683 [table] table: 0xce1d319a0903688f
+								1 [Instance] = DebreeRef
+						291 [table]:
+						59438 [table] table: 0x645045c3eb1d80ef
+								1 [Instance] = DebreeRef
+						292 [table]:
+						58546 [table] table: 0xf144757bc6ba65bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						293 [table]:
+						59412 [table] table: 0x11b093a682d4c81f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						294 [table]:
+						59225 [table] table: 0xd4024d662a46cc5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						295 [table]:
+						56394 [table] table: 0x1d6394edaef42f1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						296 [table]:
+						59476 [table] table: 0xce71258d3febeebf
+								1 [Instance] = DebreeRef
+						297 [table]:
+						59076 [table] table: 0xb84a71b04b0e324f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						298 [table]:
+						58611 [table] table: 0x277f2100f9c1745f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						299 [table]:
+						58232 [table] table: 0x81bb1348f78ec63f
+								1 [Instance] = DebreeRef
+						300 [table]:
+						58742 [table] table: 0xfd2374b818606d4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						301 [table]:
+						59401 [table] table: 0x161e248771684c7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						302 [table]:
+						58784 [table] table: 0x9f88e7381e87461f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						303 [table]:
+						55930 [table] table: 0x009e9387dd8218ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						304 [table]:
+						58940 [table] table: 0x1dd4ec53c132807f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						305 [table]:
+						57364 [table] table: 0x6291d3fd448604bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						306 [table]:
+						59457 [table] table: 0x9b5232ea2ede6cff
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						307 [table]:
+						59286 [table] table: 0xdfdabf0fcde300ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						308 [table]:
+						55772 [table] table: 0x57f89b21c5233f2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						309 [table]:
+						57610 [table] table: 0x0d507fbeb65b1c9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						310 [table]:
+						57804 [table] table: 0x72e4cb10019e438f
+								1 [Instance] = DebreeRef
+						311 [table]:
+						59471 [table] table: 0xb8af8aa1894da59f
+								1 [Instance] = DebreeRef
+						312 [table]:
+						58734 [table] table: 0xe0ae7524683a0a3f
+								1 [Instance] = DebreeRef
+						313 [table]:
+						58503 [table] table: 0x37d919e2e92c651f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						314 [table]:
+						58825 [table] table: 0xa20dd74f1da8fd3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						315 [table]:
+						59444 [table] table: 0x7bdbb3da15fbe51f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						316 [table]:
+						59051 [table] table: 0xe522113b4d98447f
+								1 [Instance] = DebreeRef
+						317 [table]:
+						58649 [table] table: 0x78542f514f7fe70f
+								1 [Instance] = DebreeRef
+						318 [table]:
+						59431 [table] table: 0x6f854c4640fae59f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						319 [table]:
+						57893 [table] table: 0x64d593185f7d505f
+								1 [Instance] = DebreeRef
+						320 [table]:
+						59044 [table] table: 0xcb0fb5d64aa11b0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						321 [table]:
+						55982 [table] table: 0xfefb986fb32419ef
+								1 [Instance] = DebreeRef
+						322 [table]:
+						58830 [table] table: 0x6991dd47078a487f
+								1 [Instance] = DebreeRef
+						323 [table]:
+						59351 [table] table: 0x778fa6c5fb39724f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						324 [table]:
+						58194 [table] table: 0xb6fe354b17f5423f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						325 [table]:
+						58919 [table] table: 0x45f63f5ad7f0ecff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						326 [table]:
+						58543 [table] table: 0x87b5a8231c64d78f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						327 [table]:
+						58893 [table] table: 0xb72a922cf369a91f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						328 [table]:
+						57397 [table] table: 0xf354a5d87e28296f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						329 [table]:
+						59299 [table] table: 0xec478401dd4446ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						330 [table]:
+						58926 [table] table: 0xaa5c71a24958f15f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						331 [table]:
+						58178 [table] table: 0x6a66e1432a4361ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						332 [table]:
+						57612 [table] table: 0x1cf5228ec5d891bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						333 [table]:
+						58501 [table] table: 0xe9c4629a2848a37f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						334 [table]:
+						57487 [table] table: 0x22c3c2c711492e8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						335 [table]:
+						58473 [table] table: 0xc26fc08672c0461f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						336 [table]:
+						59468 [table] table: 0x748700d9e237702f
+								1 [Instance] = DebreeRef
+								2 [boolean] = false
+						337 [table]:
+						58710 [table] table: 0x0fe36cf15046673f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						338 [table]:
+						58724 [table] table: 0x7ceac8e3bfdda4af
+								1 [Instance] = DebreeRef
+						339 [table]:
+						58672 [table] table: 0xb24bbfc40e906ebf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						340 [table]:
+						58478 [table] table: 0x370ceb1198d8d6df
+								1 [Instance] = DebreeRef
+						341 [table]:
+						59227 [table] table: 0x7683bac179a2c8ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						342 [table]:
+						59304 [table] table: 0x086c0a599f7cbccf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						343 [table]:
+						58668 [table] table: 0xb0a846fa3dc36b1f
+								1 [Instance] = DebreeRef
+						344 [table]:
+						59086 [table] table: 0x12e9dea74f57654f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						345 [table]:
+						55777 [table] table: 0x042503386078773f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						346 [table]:
+						58063 [table] table: 0x50848adb857a465f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						347 [table]:
+						58451 [table] table: 0x5c88e1b7cbc93b3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						348 [table]:
+						59182 [table] table: 0x062b258eae3b54cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						349 [table]:
+						58947 [table] table: 0x2e7496b68f5d840f
+								1 [Instance] = DebreeRef
+						350 [table]:
+						58819 [table] table: 0x0a8c9c3f4a9511df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						351 [table]:
+						55774 [table] table: 0xf6252045d7c6e50f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						352 [table]:
+						58226 [table] table: 0x31cab8548a48d9ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						353 [table]:
+						59402 [table] table: 0xf8a8f48f0c1c8a8f
+								1 [Instance] = DebreeRef
+						354 [table]:
+						58202 [table] table: 0x0b0a0e73244617cf
+								1 [Instance] = DebreeRef
+						355 [table]:
+						57481 [table] table: 0x89be7c557afdadef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						356 [table]:
+						58000 [table] table: 0xc76b775394a879bf
+								1 [Instance] = DebreeRef
+						357 [table]:
+						59172 [table] table: 0x37bab53ed7cfd06f
+								1 [Instance] = DebreeRef
+						358 [table]:
+						58408 [table] table: 0xd5b8f5262eedc4ef
+								1 [Instance] = DebreeRef
+						359 [table]:
+						58607 [table] table: 0xf806ca3caf67883f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						360 [table]:
+						58670 [table] table: 0x84017b09f884dc8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						361 [table]:
+						59117 [table] table: 0xe7def2906253506f
+								1 [Instance] = DebreeRef
+						362 [table]:
+						58456 [table] table: 0x39bd535778b1d7ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						363 [table]:
+						58680 [table] table: 0x20b0e0b1659ff02f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						364 [table]:
+						58217 [table] table: 0x9115babaa16c004f
+								1 [Instance] = DebreeRef
+						365 [table]:
+						57609 [table] table: 0xee14efd2ab38faef
+								1 [Instance] = DebreeRef
+						366 [table]:
+						58158 [table] table: 0x96551a567c4fc04f
+								1 [Instance] = DebreeRef
+						367 [table]:
+						58426 [table] table: 0x43e8a177bacf33af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						368 [table]:
+						59462 [table] table: 0x8772d968e0fd06ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						369 [table]:
+						59056 [table] table: 0x0c61e69306da060f
+								1 [Instance] = DebreeRef
+						370 [table]:
+						59088 [table] table: 0x5c130b87709038af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						371 [table]:
+						58669 [table] table: 0x9f5f51951057e3ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						372 [table]:
+						57740 [table] table: 0xe862fb186a2f106f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						373 [table]:
+						59277 [table] table: 0x32836aa165e8257f
+								1 [Instance] = DebreeRef
+						374 [table]:
+						58512 [table] table: 0xe3f6f5fa7494b2af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						375 [table]:
+						59229 [table] table: 0x30f917e537015c9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						376 [table]:
+						58420 [table] table: 0xcea97f209bf89f9f
+								1 [Instance] = DebreeRef
+						377 [table]:
+						55914 [table] table: 0xec400baf1ff9c6df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						378 [table]:
+						57493 [table] table: 0x76134c9e563014df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						379 [table]:
+						57815 [table] table: 0x0c708b6b1bf1257f
+								1 [Instance] = DebreeRef
+						380 [table]:
+						58046 [table] table: 0x2520546b620d33df
+								1 [Instance] = DebreeRef
+						381 [table]:
+						58685 [table] table: 0x705deb217c1c16df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						382 [table]:
+						59250 [table] table: 0x3ecbef17db2560af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						383 [table]:
+						55963 [table] table: 0xfd16220c84dca91f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						384 [table]:
+						58497 [table] table: 0x541e954975924a1f
+								1 [Instance] = DebreeRef
+						385 [table]:
+						59264 [table] table: 0xaa8f56e18661f2df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						386 [table]:
+						59272 [table] table: 0xae80bf2de87e9e1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						387 [table]:
+						58166 [table] table: 0x1a0e76afadab712f
+								1 [Instance] = DebreeRef
+						388 [table]:
+						58052 [table] table: 0x38ad01ba234eed9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						389 [table]:
+						58520 [table] table: 0xed96849207d10cdf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						390 [table]:
+						57496 [table] table: 0xedd8a1d7d44d4a0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						391 [table]:
+						59306 [table] table: 0xf93a9d046800712f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						392 [table]:
+						58735 [table] table: 0x1654ca164df58f2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						393 [table]:
+						58928 [table] table: 0xd846a6db3bdc3fff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						394 [table]:
+						58615 [table] table: 0xe38a3349568ef49f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						395 [table]:
+						58704 [table] table: 0xde900c28f8c8e0af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						396 [table]:
+						58391 [table] table: 0xcfdec3ed46ce6bcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						397 [table]:
+						59465 [table] table: 0x5aeb96333aa0b76f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						398 [table]:
+						59155 [table] table: 0xe91eae4d7d6bbbef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						399 [table]:
+						59417 [table] table: 0xf727c077796c4a3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						400 [table]:
+						58191 [table] table: 0x6f1a18a2a4a7ed5f
+								1 [Instance] = DebreeRef
+						401 [table]:
+						59463 [table] table: 0xec35f2eae73ccd8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						402 [table]:
+						59475 [table] table: 0x40de8b1145fc0a3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						403 [table]:
+						59474 [table] table: 0xd38c76810f33c8ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						404 [table]:
+						58925 [table] table: 0xad3120ab1b625b1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						405 [table]:
+						59419 [table] table: 0x82a06fbfa0a383af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						406 [table]:
+						59246 [table] table: 0x5871d95dd5630a0f
+								1 [Instance] = DebreeRef
+						407 [table]:
+						59469 [table] table: 0x0dcdcb49dae7127f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						408 [table]:
+						58176 [table] table: 0x83607218505c259f
+								1 [Instance] = DebreeRef
+						409 [table]:
+						59224 [table] table: 0x746387ed39cbb66f
+								1 [Instance] = DebreeRef
+						410 [table]:
+						59449 [table] table: 0x0e12761bdd3c7b4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						411 [table]:
+						59233 [table] table: 0x5e142054dc59ebdf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						412 [table]:
+						59443 [table] table: 0x9cc7a17370f77ddf
+								1 [Instance] = DebreeRef
+						413 [table]:
+						59208 [table] table: 0x92df5f25c77c654f
+								1 [Instance] = DebreeRef
+						414 [table]:
+						59237 [table] table: 0xaffb49772f1bb97f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						415 [table]:
+						58421 [table] table: 0x26bc001ca24b0c7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						416 [table]:
+						59240 [table] table: 0x9a61a98c5b27a3ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						417 [table]:
+						59426 [table] table: 0x7ed4cc677de3d1df
+								1 [Instance] = DebreeRef
+						418 [table]:
+						57484 [table] table: 0xbc3abf182d423f5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						419 [table]:
+						59033 [table] table: 0xf245d3d5ee0127df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						420 [table]:
+						57482 [table] table: 0x8e8c482c93a2613f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						421 [table]:
+						57499 [table] table: 0xc773064460fbdc3f
+								1 [Instance] = DebreeRef
+						422 [table]:
+						59103 [table] table: 0x0cd27afdf2ddcc0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						423 [table]:
+						59353 [table] table: 0x82ee8031b7c2ecff
+								1 [Instance] = DebreeRef
+						424 [table]:
+						58204 [table] table: 0x9916e1b40feb0a9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						425 [table]:
+						59046 [table] table: 0x8ffb9fb7d41e774f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						426 [table]:
+						58386 [table] table: 0x41680958d67239bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						427 [table]:
+						59421 [table] table: 0xd1b88ae7dad74a9f
+								1 [Instance] = DebreeRef
+						428 [table]:
+						59473 [table] table: 0xe3471e1d54408a1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						429 [table]:
+						59079 [table] table: 0x0d2feb05bcf49d6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						430 [table]:
+						59239 [table] table: 0xfd2152377291671f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						431 [table]:
+						59411 [table] table: 0x0175382f5b898e0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						432 [table]:
+						59413 [table] table: 0x34e74567af8440df
+								1 [Instance] = DebreeRef
+						433 [table]:
+						58722 [table] table: 0x62ba6e1412d6117f
+								1 [Instance] = DebreeRef
+						434 [table]:
+						59053 [table] table: 0x0195bb70c72644bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						435 [table]:
+						59405 [table] table: 0x3d565276ab52ad3f
+								1 [Instance] = DebreeRef
+						436 [table]:
+						58445 [table] table: 0xb1e86b2763a567df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						437 [table]:
+						59393 [table] table: 0xe6750543dfed250f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						438 [table]:
+						58203 [table] table: 0x359bbb3075ea8c2f
+								1 [Instance] = DebreeRef
+						439 [table]:
+						58612 [table] table: 0x6e426f72809351af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						440 [table]:
+						58745 [table] table: 0xacada58587cca0af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						441 [table]:
+						58446 [table] table: 0x80ba65bf69526b2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						442 [table]:
+						58427 [table] table: 0x6f352d703af07a1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						443 [table]:
+						59397 [table] table: 0xab27ec422c29349f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						444 [table]:
+						57937 [table] table: 0xe929e5a33179c81f
+								1 [Instance] = DebreeRef
+						445 [table]:
+						59391 [table] table: 0xef0f726a80d00e4f
+								1 [Instance] = DebreeRef
+						446 [table]:
+						59043 [table] table: 0x061b4c6729a82ccf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						447 [table]:
+						58068 [table] table: 0x02c7b513d1bf958f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						448 [table]:
+						58532 [table] table: 0x6d6f80b70c1da88f
+								1 [Instance] = DebreeRef
+						449 [table]:
+						58428 [table] table: 0xbcd212472d7d25ff
+								1 [Instance] = DebreeRef
+						450 [table]:
+						59370 [table] table: 0x353f68f2cc53376f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						451 [table]:
+						59361 [table] table: 0x4e8a4c4087a10a9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						452 [table]:
+						58787 [table] table: 0xc2bf6e81304ada5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						453 [table]:
+						58474 [table] table: 0xd360b41d89718cef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						454 [table]:
+						59329 [table] table: 0xf3056563d92914bf
+								1 [Instance] = DebreeRef
+						455 [table]:
+						58102 [table] table: 0xffaa50cf610188ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						456 [table]:
+						59110 [table] table: 0x9a8ed816418a0eff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						457 [table]:
+						59381 [table] table: 0x54bb90534e510a1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						458 [table]:
+						59379 [table] table: 0xf6e16973d3de927f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						459 [table]:
+						59367 [table] table: 0x1e259303fc5df02f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						460 [table]:
+						59365 [table] table: 0x609b0e2a2fd82bcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						461 [table]:
+						59072 [table] table: 0x27bf7a85da393c4f
+								1 [Instance] = DebreeRef
+						462 [table]:
+						58691 [table] table: 0xe35d0e6c5b1da7ef
+								1 [Instance] = DebreeRef
+						463 [table]:
+						59120 [table] table: 0x775aca90618ce71f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						464 [table]:
+						57613 [table] table: 0x33983ae08c9feecf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						465 [table]:
+						55950 [table] table: 0xde9326f50ebd10af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						466 [table]:
+						58080 [table] table: 0xd107cfc535c2572f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						467 [table]:
+						58728 [table] table: 0xd2458384a07d038f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						468 [table]:
+						58514 [table] table: 0x41ac36aba618568f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						469 [table]:
+						59352 [table] table: 0xedc14b8d4f7d881f
+								1 [Instance] = DebreeRef
+						470 [table]:
+						59073 [table] table: 0x99539579161ab4ff
+								1 [Instance] = DebreeRef
+						471 [table]:
+						58808 [table] table: 0xaaf7359b9f03b15f
+								1 [Instance] = DebreeRef
+						472 [table]:
+						57502 [table] table: 0x49eb19df90a60c5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						473 [table]:
+						58895 [table] table: 0x6c7d49d68984e9ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						474 [table]:
+						59346 [table] table: 0x57c7f1cf4f9a253f
+								1 [Instance] = DebreeRef
+						475 [table]:
+						59341 [table] table: 0xbb7ba36e2856e77f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						476 [table]:
+						59345 [table] table: 0xd82c8ced052c73bf
+								1 [Instance] = DebreeRef
+						477 [table]:
+						58833 [table] table: 0xd20ef2965278ff5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						478 [table]:
+						58524 [table] table: 0x5dfe3fdcc0087edf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						479 [table]:
+						58789 [table] table: 0xd3ea67309f2dffaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						480 [table]:
+						59331 [table] table: 0xd8f7ebd38d16b81f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						481 [table]:
+						58839 [table] table: 0x313c23c6f5016d1f
+								1 [Instance] = DebreeRef
+						482 [table]:
+						58234 [table] table: 0xd4d782ebfa2ffccf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						483 [table]:
+						59136 [table] table: 0x68bf858076d2f89f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						484 [table]:
+						59428 [table] table: 0xba81729effd999ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						485 [table]:
+						59319 [table] table: 0xa7d1ea8aa3f22eaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						486 [table]:
+						59316 [table] table: 0x8eecfe083d44635f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						487 [table]:
+						59315 [table] table: 0x85b7d69ad475674f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						488 [table]:
+						59433 [table] table: 0xdac56f08aa306bcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						489 [table]:
+						58737 [table] table: 0x582edf117f6bf50f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						490 [table]:
+						58219 [table] table: 0xa613f688dcc2235f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						491 [table]:
+						58485 [table] table: 0xd50bf8e154606b6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						492 [table]:
+						59314 [table] table: 0xbd1b093c8fa93d3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						493 [table]:
+						58188 [table] table: 0x57ccbd313dc8ad4f
+								1 [Instance] = DebreeRef
+						494 [table]:
+						59137 [table] table: 0x6b8348129f801d6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						495 [table]:
+						58237 [table] table: 0x171dd90b70a7232f
+								1 [Instance] = DebreeRef
+						496 [table]:
+						59308 [table] table: 0xd9ec789290b22f7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						497 [table]:
+						59303 [table] table: 0x5a16e7550afef76f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						498 [table]:
+						59302 [table] table: 0x3acded2dc3b9ca9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						499 [table]:
+						59297 [table] table: 0x9e41676dae203e5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						500 [table]:
+						59296 [table] table: 0x768679d56177844f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						501 [table]:
+						59295 [table] table: 0xafc453b97b84ca3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						502 [table]:
+						59293 [table] table: 0xd03f022950f508ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						503 [table]:
+						58486 [table] table: 0xaad8cc750d32b7bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						504 [table]:
+						59322 [table] table: 0x7313f420fdec302f
+								1 [Instance] = DebreeRef
+						505 [table]:
+						58613 [table] table: 0x450578dcc862b0ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						506 [table]:
+						59238 [table] table: 0xa4a4029f56451d0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						507 [table]:
+						59321 [table] table: 0x04d4984e94afd6df
+								1 [Instance] = DebreeRef
+						508 [table]:
+						59320 [table] table: 0x3db9ccc72440ebcf
+								1 [Instance] = DebreeRef
+						509 [table]:
+						59038 [table] table: 0x3ddfc3ca74567e2f
+								1 [Instance] = DebreeRef
+						510 [table]:
+						59317 [table] table: 0xce675de696e3286f
+								1 [Instance] = DebreeRef
+						511 [table]:
+						59221 [table] table: 0x8aca20a9c7c49eef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						512 [table]:
+						58228 [table] table: 0x65392c3d5fb7f69f
+								1 [Instance] = DebreeRef
+						513 [table]:
+						59287 [table] table: 0xd1c0685f3386849f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						514 [table]:
+						58657 [table] table: 0x1b007fe178e7b12f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						515 [table]:
+						55945 [table] table: 0x979a297f3161ebbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						516 [table]:
+						58464 [table] table: 0x38f91b10de248e0f
+								1 [Instance] = DebreeRef
+						517 [table]:
+						59406 [table] table: 0x5674aecc62dbf74f
+								1 [Instance] = DebreeRef
+						518 [table]:
+						59032 [table] table: 0xc502e541a5d77acf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						519 [table]:
+						58522 [table] table: 0x4fcbc34b4cbb7c4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						520 [table]:
+						59125 [table] table: 0x9a0cf5911b328a1f
+								1 [Instance] = DebreeRef
+						521 [table]:
+						58443 [table] table: 0x57a2460431c71dbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						522 [table]:
+						59269 [table] table: 0x0210269044f07aff
+								1 [Instance] = DebreeRef
+						523 [table]:
+						58624 [table] table: 0x2e85c6774f029f1f
+								1 [Instance] = DebreeRef
+						524 [table]:
+						58213 [table] table: 0x04639f69d2304fbf
+								1 [Instance] = DebreeRef
+						525 [table]:
+						58915 [table] table: 0xae33babd56dfffaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						526 [table]:
+						58935 [table] table: 0x9cf5efee2959318f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						527 [table]:
+						59275 [table] table: 0x5f0d1079dfff063f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						528 [table]:
+						58659 [table] table: 0x2ac3967117b0ef7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						529 [table]:
+						59265 [table] table: 0x9bd87a7041b0cc2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						530 [table]:
+						58747 [table] table: 0x5e7410c72f0cca9f
+								1 [Instance] = DebreeRef
+						531 [table]:
+						59259 [table] table: 0x17fa0d68a369799f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						532 [table]:
+						58689 [table] table: 0x8cc26aa983d5259f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						533 [table]:
+						59251 [table] table: 0x0638858f827123ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						534 [table]:
+						58822 [table] table: 0xcc9bb3dcafcc391f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						535 [table]:
+						58505 [table] table: 0xb2646da54717ca3f
+								1 [Instance] = DebreeRef
+						536 [table]:
+						58677 [table] table: 0xeba545036214c3af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						537 [table]:
+						59248 [table] table: 0xc8b198d7d4862d4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						538 [table]:
+						57843 [table] table: 0x9f26afb52b2dd4af
+								1 [Instance] = DebreeRef
+						539 [table]:
+						57624 [table] table: 0x16750528ae537b8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						540 [table]:
+						59442 [table] table: 0x00400f789ae6158f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						541 [table]:
+						59234 [table] table: 0x472e97cea49a972f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						542 [table]:
+						59445 [table] table: 0x5888254bccb825ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						543 [table]:
+						58744 [table] table: 0x94606f29c08e2d5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						544 [table]:
+						58412 [table] table: 0x33c62406da8a780f
+								1 [Instance] = DebreeRef
+						545 [table]:
+						59232 [table] table: 0x2172d43ef31e2ecf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						546 [table]:
+						59285 [table] table: 0x3ae272505159899f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						547 [table]:
+						58517 [table] table: 0xbe2c75f3f01ef8bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						548 [table]:
+						58483 [table] table: 0xfc34e531bcb26e9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						549 [table]:
+						59146 [table] table: 0x95691c74ffce73df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						550 [table]:
+						58481 [table] table: 0x2f720615e2b7d2ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						551 [table]:
+						59222 [table] table: 0x95875c059d16403f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						552 [table]:
+						59245 [table] table: 0xb8b207f5b3d1c87f
+								1 [Instance] = DebreeRef
+						553 [table]:
+						58758 [table] table: 0xbd9d9d5b772a750f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						554 [table]:
+						58437 [table] table: 0x7b363f96ad5eb85f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						555 [table]:
+						58759 [table] table: 0xe2484ab8504b5f1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						556 [table]:
+						58235 [table] table: 0x88a808937d4586ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						557 [table]:
+						59452 [table] table: 0x47049402cf5ba2cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						558 [table]:
+						58770 [table] table: 0x599d43496b17c0ff
+								1 [Instance] = DebreeRef
+						559 [table]:
+						58826 [table] table: 0x92d2fce8fa69a74f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						560 [table]:
+						58646 [table] table: 0x0558c79031311f1f
+								1 [Instance] = DebreeRef
+						561 [table]:
+						57622 [table] table: 0x11ba258e592c90bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						562 [table]:
+						58200 [table] table: 0x19b09aab9ae69c6f
+								1 [Instance] = DebreeRef
+						563 [table]:
+						59214 [table] table: 0xbc7bc4e6a0ec40ef
+								1 [Instance] = DebreeRef
+						564 [table]:
+						58448 [table] table: 0xa350446fb7d2210f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						565 [table]:
+						55980 [table] table: 0x15c929a54da1e9ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						566 [table]:
+						59212 [table] table: 0x5548ca05c9f938af
+								1 [Instance] = DebreeRef
+						567 [table]:
+						59210 [table] table: 0xbd8a318c0f3b655f
+								1 [Instance] = DebreeRef
+						568 [table]:
+						58490 [table] table: 0xb5b96c0c6c16e0af
+								1 [Instance] = DebreeRef
+						569 [table]:
+						59204 [table] table: 0xcb11fff1968a807f
+								1 [Instance] = DebreeRef
+						570 [table]:
+						59175 [table] table: 0x6989221fd6214baf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						571 [table]:
+						59420 [table] table: 0x93e371c7e954c6ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						572 [table]:
+						58233 [table] table: 0xafc4f87a892ede1f
+								1 [Instance] = DebreeRef
+						573 [table]:
+						58180 [table] table: 0xdc1c382cf8a1af4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						574 [table]:
+						58760 [table] table: 0xf307020a09b33bef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						575 [table]:
+						58636 [table] table: 0x0d8eac6756b4b9bf
+								1 [Instance] = DebreeRef
+						576 [table]:
+						57760 [table] table: 0x10bb6e443756d7cf
+								1 [Instance] = DebreeRef
+						577 [table]:
+						58715 [table] table: 0x227b03ba0ad3f50f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						578 [table]:
+						58896 [table] table: 0x94a07f78cef7ed3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						579 [table]:
+						59191 [table] table: 0x737a14965eca653f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						580 [table]:
+						58813 [table] table: 0x972cc38faa8286ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						581 [table]:
+						58496 [table] table: 0x3338969a1801b50f
+								1 [Instance] = DebreeRef
+						582 [table]:
+						59190 [table] table: 0x63a8af603a3421ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						583 [table]:
+						59075 [table] table: 0x987d0e0181b05c3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						584 [table]:
+						59186 [table] table: 0xc1e6124c88b0e30f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						585 [table]:
+						59328 [table] table: 0x22ca68d380ed3a6f
+								1 [Instance] = DebreeRef
+						586 [table]:
+						58529 [table] table: 0x9348914ea3ecf40f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						587 [table]:
+						58678 [table] table: 0xf265b5d3639e233f
+								1 [Instance] = DebreeRef
+						588 [table]:
+						59183 [table] table: 0x1f67df08a76569df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						589 [table]:
+						59133 [table] table: 0xda3d613b092462cf
+								1 [Instance] = DebreeRef
+						590 [table]:
+						58766 [table] table: 0xd17d18487564f02f
+								1 [Instance] = DebreeRef
+						591 [table]:
+						59178 [table] table: 0xdb1c4f6f453fd58f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						592 [table]:
+						59176 [table] table: 0xaa4a99e70ff08eff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						593 [table]:
+						58786 [table] table: 0xac1683ed63ea4e3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						594 [table]:
+						58799 [table] table: 0xf98e1427f113a5ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						595 [table]:
+						58641 [table] table: 0x67eca37c66b3917f
+								1 [Instance] = DebreeRef
+						596 [table]:
+						59170 [table] table: 0x98c6ff5628f9823f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						597 [table]:
+						59169 [table] table: 0xe99c11ffb138c0ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						598 [table]:
+						59168 [table] table: 0xca4aac575686021f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						599 [table]:
+						58541 [table] table: 0x9c52dc9363b5ecff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						600 [table]:
+						59188 [table] table: 0x0db175f42c433edf
+								1 [Instance] = DebreeRef
+						601 [table]:
+						58179 [table] table: 0xbb21acb2e3f3253f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						602 [table]:
+						59187 [table] table: 0xf6145a6ee52dd3cf
+								1 [Instance] = DebreeRef
+						603 [table]:
+						58216 [table] table: 0x157d69b3a982312f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						604 [table]:
+						59061 [table] table: 0x1eaa1270918282ef
+								1 [Instance] = DebreeRef
+						605 [table]:
+						58168 [table] table: 0x8fbfb5ed552e825f
+								1 [Instance] = DebreeRef
+						606 [table]:
+						59177 [table] table: 0x1f6f22c8feecf6bf
+								1 [Instance] = DebreeRef
+						607 [table]:
+						57836 [table] table: 0x4b2a72e0fece133f
+								1 [Instance] = DebreeRef
+						608 [table]:
+						59171 [table] table: 0x40e5dfa531082d9f
+								1 [Instance] = DebreeRef
+						609 [table]:
+						59166 [table] table: 0xe24e8359ae1b259f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						610 [table]:
+						59162 [table] table: 0xd39bd5f9e1dadc8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						611 [table]:
+						58688 [table] table: 0xe59f565dca63686f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						612 [table]:
+						58214 [table] table: 0x1d3ec9f9eb6270cf
+								1 [Instance] = DebreeRef
+						613 [table]:
+						59158 [table] table: 0x1cc15081c9d02d5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						614 [table]:
+						59156 [table] table: 0x0e4b59e64654673f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						615 [table]:
+						59153 [table] table: 0x383426c55488df1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						616 [table]:
+						59150 [table] table: 0x4bdf8b28ad2ed17f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						617 [table]:
+						58815 [table] table: 0x49f0f69fd9da0a9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						618 [table]:
+						58548 [table] table: 0xc3816e9a017422cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						619 [table]:
+						59228 [table] table: 0x61ceae5d10533b8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						620 [table]:
+						58492 [table] table: 0x3df448dd9324740f
+								1 [Instance] = DebreeRef
+						621 [table]:
+						55913 [table] table: 0xab1d5d68a6b8bbcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						622 [table]:
+						59145 [table] table: 0xfd9ea89ec6f016cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						623 [table]:
+						57676 [table] table: 0x652889a299aa182f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						624 [table]:
+						59129 [table] table: 0x1e55eaa3a29d2cff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						625 [table]:
+						58927 [table] table: 0xc9016e4c821f94af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						626 [table]:
+						59115 [table] table: 0x7db07646e14133bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						627 [table]:
+						58229 [table] table: 0x3dea9ba18465198f
+								1 [Instance] = DebreeRef
+						628 [table]:
+						55778 [table] table: 0x6cf851967b3b9d4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						629 [table]:
+						59163 [table] table: 0x37256a19e109d88f
+								1 [Instance] = DebreeRef
+						630 [table]:
+						58459 [table] table: 0x4b3d509ec284b46f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						631 [table]:
+						58847 [table] table: 0x5f4b87a271e3a5bf
+								1 [Instance] = DebreeRef
+						632 [table]:
+						59102 [table] table: 0x13b06c998b1c0a7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						633 [table]:
+						58469 [table] table: 0x5da51cf01bfe000f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						634 [table]:
+						58894 [table] table: 0xac36b371f4ab773f
+								1 [Instance] = DebreeRef
+						635 [table]:
+						59140 [table] table: 0x7d0d968427aaf90f
+								1 [Instance] = DebreeRef
+						636 [table]:
+						56667 [table] table: 0xaa89ef380180674f
+								1 [Instance] = DebreeRef
+						637 [table]:
+						59472 [table] table: 0xe9923331408ce86f
+								1 [Instance] = DebreeRef
+						638 [table]:
+						57767 [table] table: 0x45b0cd0f53c3799f
+								1 [Instance] = DebreeRef
+						639 [table]:
+						59139 [table] table: 0x87babe6add6b257f
+								1 [Instance] = DebreeRef
+						640 [table]:
+						58861 [table] table: 0x3c85d996d907fe7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						641 [table]:
+						58730 [table] table: 0x754218a6d6f2996f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						642 [table]:
+						58756 [table] table: 0x44b727cb21e8517f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						643 [table]:
+						57489 [table] table: 0x00d92f2080eb766f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						644 [table]:
+						58476 [table] table: 0x30ee654938fb084f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						645 [table]:
+						58067 [table] table: 0x1200df823afeceff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						646 [table]:
+						59441 [table] table: 0x108fb91b71944eff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						647 [table]:
+						59254 [table] table: 0x362d9e9cce8c2fff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						648 [table]:
+						59309 [table] table: 0x4ae36ce0bb65ab0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						649 [table]:
+						59325 [table] table: 0x6d44c62ba5e5d62f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						650 [table]:
+						59130 [table] table: 0x3908d3126a23978f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						651 [table]:
+						59142 [table] table: 0xafe7134f4874996f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						652 [table]:
+						58544 [table] table: 0x8ec90c4b3537b89f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						653 [table]:
+						57770 [table] table: 0x4012897330f3d6cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						654 [table]:
+						59138 [table] table: 0x2fd3de5b1c1f505f
+								1 [Instance] = DebreeRef
+						655 [table]:
+						59127 [table] table: 0xac82b4eda8b60a3f
+								1 [Instance] = DebreeRef
+						656 [table]:
+						58654 [table] table: 0x2978b8da32b81bbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						657 [table]:
+						58221 [table] table: 0xf401d414428d380f
+								1 [Instance] = DebreeRef
+						658 [table]:
+						59154 [table] table: 0x11ee5d2a30abd4af
+								1 [Instance] = DebreeRef
+						659 [table]:
+						59123 [table] table: 0x6b96c2528db1127f
+								1 [Instance] = DebreeRef
+						660 [table]:
+						59114 [table] table: 0x544d5aecf8915f6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						661 [table]:
+						59113 [table] table: 0xab16a326d7e2729f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						662 [table]:
+						59112 [table] table: 0x8bb835b808d4558f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						663 [table]:
+						58772 [table] table: 0x3510a188723de86f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						664 [table]:
+						59107 [table] table: 0x4f4f1b4115853c4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						665 [table]:
+						58900 [table] table: 0xa9ecc2d91327f3ff
+								1 [Instance] = DebreeRef
+						666 [table]:
+						59105 [table] table: 0xdeb84e2da72340ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						667 [table]:
+						59104 [table] table: 0xf50d06941d90821f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						668 [table]:
+						59100 [table] table: 0x521a3fc538d8bedf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						669 [table]:
+						59099 [table] table: 0xc128895d5f1953cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						670 [table]:
+						59116 [table] table: 0xbf21e6022b01ad9f
+								1 [Instance] = DebreeRef
+						671 [table]:
+						59065 [table] table: 0x8d3de429623d5f6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						672 [table]:
+						59098 [table] table: 0x6d5e315adda61bff
+								1 [Instance] = DebreeRef
+						673 [table]:
+						59097 [table] table: 0xa4ab5cc9071438af
+								1 [Instance] = DebreeRef
+						674 [table]:
+						58605 [table] table: 0x2a8cff4b1c181c1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						675 [table]:
+						59092 [table] table: 0xf83641449f4e0f2f
+								1 [Instance] = DebreeRef
+						676 [table]:
+						59093 [table] table: 0xefebd6c0af97c0ff
+								1 [Instance] = DebreeRef
+						677 [table]:
+						59418 [table] table: 0xdc5b3c8f514e044f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						678 [table]:
+						59080 [table] table: 0xdf518029ee49178f
+								1 [Instance] = DebreeRef
+						679 [table]:
+						59060 [table] table: 0xaa03b2fd1f0d481f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						680 [table]:
+						58903 [table] table: 0xd10e725b6fe8de6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						681 [table]:
+						58666 [table] table: 0x4a48b851a68a2d5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						682 [table]:
+						59059 [table] table: 0x55fd2356b44d0e0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						683 [table]:
+						59058 [table] table: 0x7c89e9c8acabcc7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						684 [table]:
+						57960 [table] table: 0x6ee8fcd97ed3d88f
+								1 [Instance] = DebreeRef
+						685 [table]:
+						59055 [table] table: 0x2f7fc09cfac5c0df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						686 [table]:
+						58929 [table] table: 0x3f9c317b14e2188f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						687 [table]:
+						59054 [table] table: 0xf6500d0691941dcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						688 [table]:
+						58645 [table] table: 0x2c3a3de61e60b50f
+								1 [Instance] = DebreeRef
+						689 [table]:
+						58818 [table] table: 0x2b7b4bd70164fccf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						690 [table]:
+						59048 [table] table: 0x42629cee5a5cd5ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						691 [table]:
+						59047 [table] table: 0xe727241facd8535f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						692 [table]:
+						59422 [table] table: 0xc095311f85d7776f
+								1 [Instance] = DebreeRef
+						693 [table]:
+						59387 [table] table: 0x62ceb13c595d5c1f
+								1 [Instance] = DebreeRef
+						694 [table]:
+						58714 [table] table: 0xfcc3c3a158c1fbef
+								1 [Instance] = DebreeRef
+						695 [table]:
+						58890 [table] table: 0x3599a528442d276f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						696 [table]:
+						59041 [table] table: 0xc50612a004113d8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						697 [table]:
+						59040 [table] table: 0xd2cbc20ecf4f16ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						698 [table]:
+						59036 [table] table: 0x5462a681fa77027f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						699 [table]:
+						58484 [table] table: 0x16b104342a5b527f
+								1 [Instance] = DebreeRef
+						700 [table]:
+						59035 [table] table: 0x31caf81b74a9a50f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						701 [table]:
+						59424 [table] table: 0x2633e82f17543ccf
+								1 [Instance] = DebreeRef
+						702 [table]:
+						59031 [table] table: 0x6784d6225c15b56f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						703 [table]:
+						59062 [table] table: 0x79e8c322e8d1c43f
+								1 [Instance] = DebreeRef
+						704 [table]:
+						58475 [table] table: 0xe3a55fa547a34e3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						705 [table]:
+						58625 [table] table: 0x254111cf09adfbef
+								1 [Instance] = DebreeRef
+						706 [table]:
+						58610 [table] table: 0x1f43bb9216154e4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						707 [table]:
+						58621 [table] table: 0x12ade8644c27175f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						708 [table]:
+						58431 [table] table: 0x8c463929d8e4047f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						709 [table]:
+						59318 [table] table: 0xe56a377f2d11aebf
+								1 [Instance] = DebreeRef
+						710 [table]:
+						57768 [table] table: 0x18d38d01ae6760af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						711 [table]:
+						59066 [table] table: 0x95e8d9996afd33bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						712 [table]:
+						59111 [table] table: 0x8664afbcb4d0f48f
+								1 [Instance] = DebreeRef
+						713 [table]:
+						59084 [table] table: 0xb13f07720ffe0eff
+								1 [Instance] = DebreeRef
+						714 [table]:
+						59067 [table] table: 0x05108769a9c740ef
+								1 [Instance] = DebreeRef
+						715 [table]:
+						58220 [table] table: 0x4ff2d97b828c9bbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						716 [table]:
+						59028 [table] table: 0x248a285678a1cc0f
+								1 [Instance] = DebreeRef
+						717 [table]:
+						59087 [table] table: 0x6334a90f0866655f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						718 [table]:
+						59085 [table] table: 0x01daf65f86872f3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						719 [table]:
+						58844 [table] table: 0xd837ae279577d4df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						720 [table]:
+						58950 [table] table: 0xbcb03e22992b7d5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						721 [table]:
+						58665 [table] table: 0x511d6baa8f61357f
+								1 [Instance] = DebreeRef
+						722 [table]:
+						58948 [table] table: 0xd4590911ee2c30cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						723 [table]:
+						58934 [table] table: 0x56c3a1d43c8fd36f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						724 [table]:
+						58933 [table] table: 0x262a5b57d6bc5c6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						725 [table]:
+						58932 [table] table: 0xfed4acef0f7a799f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						726 [table]:
+						58162 [table] table: 0xffe754b21e93462f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						727 [table]:
+						58931 [table] table: 0x7315df97f11e40ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						728 [table]:
+						58924 [table] table: 0xf672f53bf210390f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						729 [table]:
+						58912 [table] table: 0x7ed3a1280921adaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						730 [table]:
+						58911 [table] table: 0x99cf8f5115a8baef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						731 [table]:
+						58909 [table] table: 0x4bc55bb26734ce0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						732 [table]:
+						58907 [table] table: 0x0ffda23df8fd04bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						733 [table]:
+						58906 [table] table: 0x26d71a45df3fca6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						734 [table]:
+						58400 [table] table: 0xd8151501ca4a7aff
+								1 [Instance] = DebreeRef
+						735 [table]:
+						59448 [table] table: 0x29b55eeb847e193f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						736 [table]:
+						58182 [table] table: 0x2eaa8ff8370fd6af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						737 [table]:
+						59347 [table] table: 0x180928501322462f
+								1 [Instance] = DebreeRef
+						738 [table]:
+						58892 [table] table: 0xde2822b618285b0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						739 [table]:
+						58891 [table] table: 0x1a4ea8bf84ceebbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						740 [table]:
+						58673 [table] table: 0x11f7d4052b58927f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						741 [table]:
+						59042 [table] table: 0x0f4611ef320a2bbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						742 [table]:
+						58887 [table] table: 0xd40e4a07d54a7d8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						743 [table]:
+						59242 [table] table: 0xc9dfce625a8e8a2f
+								1 [Instance] = DebreeRef
+						744 [table]:
+						58923 [table] table: 0x3b63ac1447d3786f
+								1 [Instance] = DebreeRef
+						745 [table]:
+						58471 [table] table: 0x799aded5089caebf
+								1 [Instance] = DebreeRef
+						746 [table]:
+						59106 [table] table: 0x379ab9b1ac55023f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						747 [table]:
+						58889 [table] table: 0x5ed68614206866cf
+								1 [Instance] = DebreeRef
+						748 [table]:
+						57971 [table] table: 0x88b01efb8a2780ff
+								1 [Instance] = DebreeRef
+						749 [table]:
+						58829 [table] table: 0xeda36447479fc44f
+								1 [Instance] = DebreeRef
+						750 [table]:
+						58504 [table] table: 0x432963c91c4008ef
+								1 [Instance] = DebreeRef
+						751 [table]:
+						58882 [table] table: 0x4f311510d3f5296f
+								1 [Instance] = DebreeRef
+						752 [table]:
+						57769 [table] table: 0x46781c2d7cc02d4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						753 [table]:
+						58917 [table] table: 0xdf960b307e524abf
+								1 [Instance] = DebreeRef
+						754 [table]:
+						59427 [table] table: 0xda426634901f791f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						755 [table]:
+						57620 [table] table: 0xa54f5e2dbbd7ef3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						756 [table]:
+						58746 [table] table: 0x952e32d1b2f143af
+								1 [Instance] = DebreeRef
+						757 [table]:
+						57488 [table] table: 0x130c96becb892b9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						758 [table]:
+						58185 [table] table: 0x20b2b2c5730b779f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						759 [table]:
+						57765 [table] table: 0x1a1a6eb5f028e59f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						760 [table]:
+						58793 [table] table: 0xceeae987670a18cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						761 [table]:
+						57771 [table] table: 0x4e9ae9b55c32273f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						762 [table]:
+						58626 [table] table: 0xb8372b515e421c8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						763 [table]:
+						58781 [table] table: 0xe902d06d8ce1fe7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						764 [table]:
+						55912 [table] table: 0x9acaa0feaa7a5ebf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						765 [table]:
+						58898 [table] table: 0x407e8f6022bdca8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						766 [table]:
+						58547 [table] table: 0x12fcef4959b6d62f
+								1 [Instance] = DebreeRef
+						767 [table]:
+						58916 [table] table: 0xf59e9605af98d2ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						768 [table]:
+						58862 [table] table: 0x50887fc6b4404e3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						769 [table]:
+						58169 [table] table: 0x9dc4f8be748eb02f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						770 [table]:
+						59173 [table] table: 0xb803892fe384bc4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						771 [table]:
+						58703 [table] table: 0x3232bbcf17e9ed5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						772 [table]:
+						58708 [table] table: 0x79c7599e881140ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						773 [table]:
+						57623 [table] table: 0xba6cda97c6eb5eef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						774 [table]:
+						58763 [table] table: 0x61c52d53f587ad5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						775 [table]:
+						58876 [table] table: 0xe751419e17a1b46f
+								1 [Instance] = DebreeRef
+						776 [table]:
+						59423 [table] table: 0x2f6e1f874c065bbf
+								1 [Instance] = DebreeRef
+						777 [table]:
+						58620 [table] table: 0xa25e963c8da4844f
+								1 [Instance] = DebreeRef
+						778 [table]:
+						58945 [table] table: 0x58f4c16832a6da4f
+								1 [Instance] = DebreeRef
+						779 [table]:
+						59089 [table] table: 0xc54e41fe9bc21bff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						780 [table]:
+						58450 [table] table: 0x45d5d318040f9fef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						781 [table]:
+						58406 [table] table: 0x714d5d20c9d6cc2f
+								1 [Instance] = DebreeRef
+						782 [table]:
+						58850 [table] table: 0x7bb5edc10f3a37bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						783 [table]:
+						58170 [table] table: 0xcc8bd86cb5cc9e1f
+								1 [Instance] = DebreeRef
+						784 [table]:
+						58650 [table] table: 0x8f3e6b0e7b8f659f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						785 [table]:
+						58189 [table] table: 0xc2c91fe1a5e50cbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						786 [table]:
+						58755 [table] table: 0x6ff02c733ace0f2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						787 [table]:
+						57679 [table] table: 0xfc7585b5c228a54f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						788 [table]:
+						58729 [table] table: 0x43817c2f2fa3c49f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						789 [table]:
+						57739 [table] table: 0x8525b6ea17ff350f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						790 [table]:
+						58511 [table] table: 0xf1233e86d2d53e5f
+								1 [Instance] = DebreeRef
+						791 [table]:
+						58436 [table] table: 0x28715100669fda4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						792 [table]:
+						58482 [table] table: 0xd791af822504318f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						793 [table]:
+						58276 [table] table: 0xb00e3b439dba1d6f
+								1 [Instance] = DebreeRef
+						794 [table]:
+						58507 [table] table: 0x7477b0c33b81993f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						795 [table]:
+						58721 [table] table: 0x90d8e98e32d2659f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						796 [table]:
+						59057 [table] table: 0x544afc26e3e8862f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						797 [table]:
+						58952 [table] table: 0x6690ad1bc71e3a1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						798 [table]:
+						58836 [table] table: 0xde57685ed2b0a70f
+								1 [Instance] = DebreeRef
+						799 [table]:
+						58700 [table] table: 0x11d7727abd984f2f
+								1 [Instance] = DebreeRef
+						800 [table]:
+						58209 [table] table: 0x60ff0cc27189391f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						801 [table]:
+						58843 [table] table: 0xeb5a65bfeb84f1cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						802 [table]:
+						58838 [table] table: 0xac8429b741fca9ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						803 [table]:
+						57833 [table] table: 0x5adf1fbc89739b1f
+								1 [Instance] = DebreeRef
+						804 [table]:
+						58834 [table] table: 0xc559e3208abe1aaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						805 [table]:
+						58104 [table] table: 0x03e7cd38bfae917f
+								1 [Instance] = DebreeRef
+						806 [table]:
+						55931 [table] table: 0x1073c43ff76c3a3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						807 [table]:
+						58077 [table] table: 0x46726febb23294cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						808 [table]:
+						58845 [table] table: 0x1396ce96a4fca13f
+								1 [Instance] = DebreeRef
+						809 [table]:
+						58846 [table] table: 0x643751d39ab29d6f
+								1 [Instance] = DebreeRef
+						810 [table]:
+						55935 [table] table: 0x74a72bde526d56ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						811 [table]:
+						58536 [table] table: 0x3be936ba9f0c1c3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						812 [table]:
+						58225 [table] table: 0xf3b30f82138887af
+								1 [Instance] = DebreeRef
+						813 [table]:
+						58835 [table] table: 0xf76a74e4bbe79b7f
+								1 [Instance] = DebreeRef
+						814 [table]:
+						57492 [table] table: 0x214f90047e8231cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						815 [table]:
+						58236 [table] table: 0x6ac759e36ca9b2df
+								1 [Instance] = DebreeRef
+						816 [table]:
+						58949 [table] table: 0xb54f927521537d2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						817 [table]:
+						58837 [table] table: 0x7de2abbe77a8b0cf
+								1 [Instance] = DebreeRef
+						818 [table]:
+						58718 [table] table: 0x589d647440c5038f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						819 [table]:
+						58740 [table] table: 0xabf88bf5aa8dbbef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						820 [table]:
+						57797 [table] table: 0x41dcd9d226f825bf
+								1 [Instance] = DebreeRef
+						821 [table]:
+						58820 [table] table: 0x75c2709793c3312f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						822 [table]:
+						58218 [table] table: 0xa04ea61cba2a425f
+								1 [Instance] = DebreeRef
+						823 [table]:
+						57485 [table] table: 0x454dd5e6e7f4daaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						824 [table]:
+						58823 [table] table: 0xd5790db6b50fd9ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						825 [table]:
+						59249 [table] table: 0xd996e4bffdf46d5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						826 [table]:
+						58754 [table] table: 0x24de9822930cf3df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						827 [table]:
+						58177 [table] table: 0xd156ea728b647bef
+								1 [Instance] = DebreeRef
+						828 [table]:
+						58638 [table] table: 0x5b44593efb0f2d4f
+								1 [Instance] = DebreeRef
+						829 [table]:
+						58635 [table] table: 0x8b87d9176f39673f
+								1 [Instance] = DebreeRef
+						830 [table]:
+						58699 [table] table: 0x011343d8a45bb3df
+								1 [Instance] = DebreeRef
+						831 [table]:
+						59326 [table] table: 0x56199edb3c96fc7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						832 [table]:
+						58269 [table] table: 0x35b231db40c0f90f
+								1 [Instance] = DebreeRef
+						833 [table]:
+						57036 [table] table: 0xc7ceb3f7d9f7f91f
+								1 [Instance] = DebreeRef
+						834 [table]:
+						57617 [table] table: 0x908ddb6667235d0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						835 [table]:
+						58888 [table] table: 0xccc51e6e0d6b5a9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						836 [table]:
+						58499 [table] table: 0x9b423faa9bacfddf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						837 [table]:
+						58705 [table] table: 0xa035ff04cbac9c8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						838 [table]:
+						58712 [table] table: 0x8ec5fccdd8a32d4f
+								1 [Instance] = DebreeRef
+						839 [table]:
+						58556 [table] table: 0xec70e42c55fa77ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						840 [table]:
+						58918 [table] table: 0x5ba6b98e8081559f
+								1 [Instance] = DebreeRef
+						841 [table]:
+						58840 [table] table: 0x00d1b128efb36def
+								1 [Instance] = DebreeRef
+						842 [table]:
+						58679 [table] table: 0x1728456ad9db0a1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						843 [table]:
+						58453 [table] table: 0x0f02d657262b695f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						844 [table]:
+						58692 [table] table: 0x41f67d18d493690f
+								1 [Instance] = DebreeRef
+						845 [table]:
+						55776 [table] table: 0x34ae78a629a62bef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						846 [table]:
+						58402 [table] table: 0xbab5283567aa3bef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						847 [table]:
+						58794 [table] table: 0x5cbcc2665656a52f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						848 [table]:
+						58768 [table] table: 0xf7b4c99bbcb85c8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						849 [table]:
+						58093 [table] table: 0xe7d432ba0db6e92f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						850 [table]:
+						58523 [table] table: 0x2b2f1cf1cfd478af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						851 [table]:
+						55871 [table] table: 0xebf453fe5b31bccf
+								1 [Instance] = DebreeRef
+						852 [table]:
+						58559 [table] table: 0xf93878b18108598f
+								1 [Instance] = DebreeRef
+						853 [table]:
+						58190 [table] table: 0xd209f4722f16f5cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						854 [table]:
+						55984 [table] table: 0x5e030c6db99c935f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						855 [table]:
+						57813 [table] table: 0x3168a01c92ded96f
+								1 [Instance] = DebreeRef
+						856 [table]:
+						57497 [table] table: 0x95262a7ffd2b041f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						857 [table]:
+						58167 [table] table: 0x660826e64326840f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						858 [table]:
+						59409 [table] table: 0x7521b1c7d263c4bf
+								1 [Instance] = DebreeRef
+						859 [table]:
+						58842 [table] table: 0xaa897b07e2f5d0bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						860 [table]:
+						58540 [table] table: 0xa56ff1006b02adaf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						861 [table]:
+						59266 [table] table: 0xfc0642023b02167f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						862 [table]:
+						58706 [table] table: 0x334926824a24350f
+								1 [Instance] = DebreeRef
+						863 [table]:
+						59466 [table] table: 0x6634303c337f7e5f
+								1 [Instance] = DebreeRef
+						864 [table]:
+						58711 [table] table: 0xbdb02d952d9e16cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						865 [table]:
+						57362 [table] table: 0x8b7c85a67ef3635f
+								1 [Instance] = DebreeRef
+						866 [table]:
+						58452 [table] table: 0x243fee2f92e9694f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						867 [table]:
+						59371 [table] table: 0xdc007c9c35029bbf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						868 [table]:
+						58433 [table] table: 0xdfc956754898801f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						869 [table]:
+						55927 [table] table: 0x3ddf9e5f8877c27f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						870 [table]:
+						58674 [table] table: 0x57299c0bc0536fff
+								1 [Instance] = DebreeRef
+						871 [table]:
+						55962 [table] table: 0x2881015ffec8ab0f
+								1 [Instance] = DebreeRef
+						872 [table]:
+						57500 [table] table: 0x9b6181000fc5803f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						873 [table]:
+						57946 [table] table: 0xf383946304bd978f
+								1 [Instance] = DebreeRef
+						874 [table]:
+						58515 [table] table: 0x7061aa2b229a339f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						875 [table]:
+						58723 [table] table: 0x2c080960a86835bf
+								1 [Instance] = DebreeRef
+						876 [table]:
+						55944 [table] table: 0x8ea557108810276f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						877 [table]:
+						59189 [table] table: 0xb21ba5d6c362211f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						878 [table]:
+						58776 [table] table: 0x5ceb7b0b12c32d7f
+								1 [Instance] = DebreeRef
+						879 [table]:
+						58092 [table] table: 0xe70194059f2056df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						880 [table]:
+						58045 [table] table: 0xdfb85923bc6a596f
+								1 [Instance] = DebreeRef
+						881 [table]:
+						57805 [table] table: 0x423ff582bb5f849f
+								1 [Instance] = DebreeRef
+						882 [table]:
+						58432 [table] table: 0xb71d8fc903da460f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						883 [table]:
+						58731 [table] table: 0x1c07acd8f9c1b9bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						884 [table]:
+						58384 [table] table: 0x31106c825bb9838f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						885 [table]:
+						58764 [table] table: 0x561ad0c3ed3420af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						886 [table]:
+						58614 [table] table: 0xbcff5cb531cdd38f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						887 [table]:
+						58675 [table] table: 0xbae29f932ae7fe5f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						888 [table]:
+						58762 [table] table: 0x9080a7e39a30ed4f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						889 [table]:
+						58693 [table] table: 0xeace400e2caa60af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						890 [table]:
+						58761 [table] table: 0x83c25d8bc2e1e73f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						891 [table]:
+						58701 [table] table: 0x13d86edca543a73f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						892 [table]:
+						58549 [table] table: 0x3042260bdbc2afdf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						893 [table]:
+						58495 [table] table: 0xe06dfee4c1d21f1f
+								1 [Instance] = DebreeRef
+						894 [table]:
+						58434 [table] table: 0xf6b67add9159c2ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						895 [table]:
+						57365 [table] table: 0x4dbc25518c505dcf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						896 [table]:
+						58205 [table] table: 0xdd4e20821a4b567f
+								1 [Instance] = DebreeRef
+						897 [table]:
+						58930 [table] table: 0x1f9f55f71c18002f
+								1 [Instance] = DebreeRef
+						898 [table]:
+						58385 [table] table: 0x203d706c24fa449f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						899 [table]:
+						58470 [table] table: 0x4acd864dc152286f
+								1 [Instance] = DebreeRef
+						900 [table]:
+						58627 [table] table: 0x677222c57a71e59f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						901 [table]:
+						59220 [table] table: 0x2d26784ac224eb9f
+								1 [Instance] = DebreeRef
+						902 [table]:
+						59108 [table] table: 0x6800f0f572d7865f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						903 [table]:
+						58078 [table] table: 0xaeaf19184b65a9df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						904 [table]:
+						58936 [table] table: 0x39a0302d0e6018cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						905 [table]:
+						59179 [table] table: 0xfc3300c79c7cf29f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						906 [table]:
+						55936 [table] table: 0x9c624a3409ad7d8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						907 [table]:
+						58561 [table] table: 0x92aeae04febf117f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						908 [table]:
+						58606 [table] table: 0x29f906daa556c6ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						909 [table]:
+						57366 [table] table: 0x90cb2f39f198ca8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						910 [table]:
+						58741 [table] table: 0x9a2e4059b3ce673f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						911 [table]:
+						59094 [table] table: 0x5c5a8c7a0c89d1bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						912 [table]:
+						58076 [table] table: 0x7d14704bd98373bf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						913 [table]:
+						57670 [table] table: 0x1998cc143d91b48f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						914 [table]:
+						55947 [table] table: 0x69445f37e7692f7f
+								1 [Instance] = DebreeRef
+						915 [table]:
+						58736 [table] table: 0x3973f6809488d17f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						916 [table]:
+						58816 [table] table: 0xd8cddee7f098376f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						917 [table]:
+						58211 [table] table: 0xc08995bb4367fd3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						918 [table]:
+						58231 [table] table: 0x73c051701f2b6b0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						919 [table]:
+						58727 [table] table: 0xe10a557e593940ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						920 [table]:
+						59180 [table] table: 0x24f65cbe7bbddf6f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						921 [table]:
+						59284 [table] table: 0xdbec5ec1a898d88f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						922 [table]:
+						59241 [table] table: 0xeee89a90612c54df
+								1 [Instance] = DebreeRef
+						923 [table]:
+						58655 [table] table: 0x098d934c2a7a7ccf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						924 [table]:
+						57733 [table] table: 0xac2b4b10f2f5ca7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						925 [table]:
+						58664 [table] table: 0x27b0242cc5d6d32f
+								1 [Instance] = DebreeRef
+						926 [table]:
+						57486 [table] table: 0x4d870a6cfe27e9ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						927 [table]:
+						58653 [table] table: 0xf61b047995fab76f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						928 [table]:
+						58184 [table] table: 0x7f715a2d45a8528f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						929 [table]:
+						59185 [table] table: 0xd0a1ca36f007a77f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						930 [table]:
+						59247 [table] table: 0x248512d816f2e59f
+								1 [Instance] = DebreeRef
+						931 [table]:
+						58083 [table] table: 0x9ce00178cebd9f1f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						932 [table]:
+						58694 [table] table: 0x991c9de0b7ec23ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						933 [table]:
+						58749 [table] table: 0xb1e360beaff9c8ef
+								1 [Instance] = DebreeRef
+						934 [table]:
+						58681 [table] table: 0x74a36abad8018a3f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						935 [table]:
+						58660 [table] table: 0x7faa3868c267b40f
+								1 [Instance] = DebreeRef
+						936 [table]:
+						58172 [table] table: 0x49520cb6ead9212f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						937 [table]:
+						55961 [table] table: 0x1a339d863c1b5b0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						938 [table]:
+						58019 [table] table: 0x72e33baa996fcf2f
+								1 [Instance] = DebreeRef
+						939 [table]:
+						58878 [table] table: 0xd765b66319ffc6ef
+								1 [Instance] = DebreeRef
+						940 [table]:
+						58407 [table] table: 0xbd15c2b86791063f
+								1 [Instance] = DebreeRef
+						941 [table]:
+						59360 [table] table: 0x5034d6dbb61a6ebf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						942 [table]:
+						57396 [table] table: 0xc4ebbf20772280df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						943 [table]:
+						58667 [table] table: 0x668a0ffdaf68a0af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						944 [table]:
+						58442 [table] table: 0x3f608f9ece98f56f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						945 [table]:
+						58608 [table] table: 0x66aafc5ca8ad8d8f
+								1 [Instance] = DebreeRef
+						946 [table]:
+						58812 [table] table: 0xbc79b56755d1c3af
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						947 [table]:
+						58488 [table] table: 0xed3ae34efdc44f8f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						948 [table]:
+						57964 [table] table: 0x82ce780bcdff2cff
+								1 [Instance] = DebreeRef
+						949 [table]:
+						59160 [table] table: 0x4cc43865f895e3ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						950 [table]:
+						58695 [table] table: 0x205423801b144f2f
+								1 [Instance] = DebreeRef
+						951 [table]:
+						58472 [table] table: 0x58b7e961f7dfebcf
+								1 [Instance] = DebreeRef
+						952 [table]:
+						58639 [table] table: 0xa1691e3e2d2ca3ff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						953 [table]:
+						59050 [table] table: 0x60286fbf4982cf9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						954 [table]:
+						58550 [table] table: 0x6104bdb3b0f1e32f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						955 [table]:
+						58064 [table] table: 0x2141f67442380baf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						956 [table]:
+						58800 [table] table: 0xd8d9488f17c2993f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						957 [table]:
+						57947 [table] table: 0x5687ee242e0662cf
+								1 [Instance] = DebreeRef
+						958 [table]:
+						57965 [table] table: 0x89153203cef6c38f
+								1 [Instance] = DebreeRef
+						959 [table]:
+						58468 [table] table: 0x6499f6a6bd3cfe7f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						960 [table]:
+						58444 [table] table: 0x6ee7128e58153acf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						961 [table]:
+						58183 [table] table: 0x065c656a8eee3dff
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						962 [table]:
+						57611 [table] table: 0x743396041f19316f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						963 [table]:
+						59124 [table] table: 0xbb3b8a214263b40f
+								1 [Instance] = DebreeRef
+						964 [table]:
+						59467 [table] table: 0x2b6121504cc47ccf
+								1 [Instance] = DebreeRef
+						965 [table]:
+						58424 [table] table: 0x0966996910a8881f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						966 [table]:
+						59327 [table] table: 0x519f5443478f9f9f
+								1 [Instance] = DebreeRef
+						967 [table]:
+						55773 [table] table: 0xcf2e35d1fe71e17f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						968 [table]:
+						58560 [table] table: 0xca6a8c2dffa9b69f
+								1 [Instance] = DebreeRef
+						969 [table]:
+						58630 [table] table: 0x7c0fa3a8d2ef273f
+								1 [Instance] = DebreeRef
+						970 [table]:
+						57494 [table] table: 0x5f360927adefca2f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						971 [table]:
+						58502 [table] table: 0xce86720cef8a6f0f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						972 [table]:
+						59263 [table] table: 0x4a722f554f34d7cf
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						973 [table]:
+						58899 [table] table: 0x7113f6d1b6788f9f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						974 [table]:
+						55771 [table] table: 0x6097c28db3f363df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						975 [table]:
+						57395 [table] table: 0x94173bec963d2eaf
+								1 [Instance] = DebreeRef
+						976 [table]:
+						59101 [table] table: 0x636d2029c19fd82f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+								3 [Instance] = Tween
+						977 [table]:
+						58684 [table] table: 0xfe1b0fecb219340f
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						978 [table]:
+						56668 [table] table: 0xd9d8e49648723d3f
+								1 [Instance] = DebreeRef
+						979 [table]:
+						58387 [table] table: 0xe6ede2aad9f7f3df
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+						980 [table]:
+						57619 [table] table: 0xae1836965084e3ef
+								1 [Instance] = DebreeRef
+								2 [boolean] = true
+				10 [function] = ColorSeqLerpVec
+				11 [function] = DebreeSound
+				12 [function] = Burn
+				13 [function] = Domain
+				14 [function] = PlaySound
+				15 [function] = ApplyCopyOutfit
+				16 [function] = KnitStart
+				17 [string] = FXController
+				18 [function] = Bleed
+				19 [function] = DustBreak
+				20 [function] = ArmFlash
+				21 [function] = DustTrail
+				22 [function] = Flash
+		5 [Instance] = Sounds
+
+Function Constants: Unknown Name
+		1 [string] = Gojo
+		2 [string] = ReversalRed
+		3 [string] = RedExplode
+		4 [string] = Clone
+		5 [string] = Position
+		6 [string] = workspace
+		7 [Instance] = Workspace
+		8 [string] = Effects
+		9 [string] = Parent
+		10 [string] = AddItem
+		11 [string] = Burst
+		12 [string] = Emit
+		13 [string] = Sparks
+		14 [string] = Wind
+		15 [string] = Dust
+		16 [string] = Light
+		17 [string] = TweenInfo
+		18 [string] = new
+		20 [number] = 0.5
+		21 [string] = Brightness
+		22 [number] = 0
+		24 [string] = Create
+		25 [string] = Play
+		26 [string] = Explode
+		27 [string] = game
+		28 [Instance] = Ugc
+		29 [string] = SoundService
+		30 [string] = Effect
+		31 [string] = PlaySound
+
+====================================================================================================
+
+Function Dump: Unknown Name
+
+Function Upvalues: Unknown Name
+		1 [Instance] = TweenService
+		2 [table] (Recursive table detected)
+		3 [Instance] = Sounds
+
+Function Constants: Unknown Name
+		1 [string] = HumanoidRootPart
+		2 [string] = Flip
+		3 [string] = Sparks1
+		4 [string] = Enabled
+		5 [string] = Sparks2
+		6 [string] = Charging
+		7 [string] = Wind
+		8 [string] = Wind2
+		9 [string] = Emit
+		10 [string] = TweenInfo
+		11 [string] = new
+		13 [string] = Enum
+		14 [string] = EasingStyle
+		15 [string] = Exponential
+		16 [EnumItem] = Enum.EasingStyle.Exponential
+		17 [string] = TimeScale
+		18 [number] = 0.05
+		20 [string] = Create
+		21 [string] = Play
+		22 [string] = Gojo
+		23 [string] = RedFlip
+		24 [string] = game
+		25 [Instance] = Ugc
+		26 [string] = SoundService
+		27 [string] = Voice
+		28 [string] = PlaySound
+
+====================================================================================================
+
+Function Dump: Unknown Name
+
+Function Upvalues: Unknown Name
+		1 [Instance] = Utils
+		2 [Instance] = Debris
+		3 [table] (Recursive table detected)
+
+Function Constants: Unknown Name
+		1 [string] = HumanoidRootPart
+		2 [string] = Gore
+		3 [string] = _G
+		5 [string] = Settings
+		6 [string] = Heian
+		7 [string] = BloodSpread
+		8 [string] = Clone
+		9 [string] = Head
+		10 [string] = Parent
+		11 [string] = Emit
+		12 [string] = AddItem
+		13 [string] = Bleed
+
+====================================================================================================
+
+Function Dump: Unknown Name
+
+Function Upvalues: Unknown Name
+		1 [table] (Recursive table detected)
+		2 [Instance] = Sounds
+		3 [Instance] = TweenService
+
+Function Constants: Unknown Name
+		1 [string] = HumanoidRootPart
+		2 [string] = FindFirstChild
+		3 [string] = Gojo
+		4 [string] = ReversalRed
+		5 [string] = Wind
+		6 [string] = game
+		7 [Instance] = Ugc
+		8 [string] = SoundService
+		9 [string] = Effect
+		10 [string] = PlaySound
+		11 [string] = TweenInfo
+		12 [string] = new
+		14 [number] = 0.5
+		15 [string] = Enum
+		16 [string] = EasingStyle
+		17 [string] = Circular
+		18 [EnumItem] = Enum.EasingStyle.Circular
+		19 [string] = EasingDirection
+		20 [string] = In
+		21 [EnumItem] = Enum.EasingDirection.In
+		22 [string] = Size
+		23 [Vector3] = 0.8999999761581421, 0.8999999761581421, 0.8999999761581421
+		25 [string] = Create
+		26 [string] = Play
+		27 [string] = Center
+		28 [string] = Light
+		29 [string] = Brightness
+		30 [number] = 40
+		31 [string] = Range
+		32 [number] = 8
+		34 [string] = Charge
+		35 [number] = 0.3
+		36 [string] = Rate
+		37 [string] = TimeScale
+		38 [number] = 1
+		40 [string] = task
+		41 [string] = wait
+		43 [string] = Enabled
+		44 [number] = 0.6
+		45 [string] = Out
+		46 [EnumItem] = Enum.EasingDirection.Out
+		47 [number] = 16
+		49 [number] = 0.2
+		50 [string] = Throw
+
+====================================================================================================
+
+Function Dump: KnitStart
+
+Function Upvalues: KnitStart
+		1 [table] (Recursive table detected)
+		2 [Instance] = Sounds
+		3 [Instance] = TweenService
+		4 [Instance] = Utils
+		5 [Instance] = Debris
+		6 [table]:
+		6 [table] table: 0xb8761510d96bca2f
+				1 [table]:
+				Activated [table] table: 0x3bc656aa55b7041f
+						1 [boolean] = true
+						2 [boolean] = false
+						3 [Instance] = Activated
+				2 [table]:
+				Effects [table] table: 0x044c65595b31803f
+						1 [boolean] = true
+						2 [boolean] = false
+						3 [Instance] = Effects
+
+Function Constants: KnitStart
+		1 [string] = Red
+		2 [string] = Explode
+		3 [string] = Finisher
+		4 [string] = Flip
+		5 [string] = Effects
+		6 [string] = Connect
+
+====================================================================================================
+
+Function Dump: KnitInit
+
+Function Upvalues: KnitInit
+		1 [table] (Recursive table detected)
+		2 [table]:
+		2 [table] table: 0x952b00f30f0d4cef
+				1 [function] = AddControllers
+				2 [function] = GetService
+				3 [function] = GetController
+				4 [Instance] = Imthedevourking
+				5 [function] = AddControllersDeep
+				6 [function] = Start
+				7 [function] = OnStart
+				8 [Instance] = Knit
+				9 [function] = CreateController
+		3 [table] (Recursive table detected)
+
+Function Constants: KnitInit
+		1 [string] = GetService
+		2 [string] = ReversalRedService
+		3 [string] = GetController
+		4 [string] = FXController
+
+====================================================================================================
+]]
